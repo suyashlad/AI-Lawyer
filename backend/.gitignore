@@ -1,0 +1,7 @@
+venv/
+.env
+yodal-ns1-dev-f876fd763179.json
+__pycache__/
+*.py[cod]
+*.pyo
+*.log

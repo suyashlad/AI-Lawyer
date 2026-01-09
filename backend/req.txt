@@ -1,0 +1,13 @@
+Flask
+Flask-Cors
+
+requests
+
+faiss-cpu
+
+sentence-transformers
+
+PyPDF2
+
+python-dotenv
+google-generativeai 
